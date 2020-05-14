@@ -1,4 +1,4 @@
-###    Install Scipion (UBUNTU 18.04)
+``###    Install Scipion (UBUNTU 18.04)
 
 #    Download Scipion and Scipion-PKPD
 cd ~/git/
@@ -34,4 +34,4 @@ cd ~/git/scipion
 
 ln -s ~/git/scipion-pkpd/pkpd ~/git/scipion/software/lib/python2.7/site-packages
 ./scipion python -m pip install openpyxl
-./scipion python -m pip install scipy==1.2.3 
+./scipion python -m pip install scipy==1.2.3 ''
