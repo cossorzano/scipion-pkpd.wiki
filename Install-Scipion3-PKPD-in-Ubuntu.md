@@ -12,7 +12,7 @@ python -m scipioninstaller scipion3 -j 4 -noXmipp
 git clone --branch python3_migration https://github.com/cossorzano/scipion-pkpd.git
 ~/scipion3/scipion3 installp -p /home/user/scipion-pkpd --devel
 ```
-1. Install scipion-pkpd in its development branch
+3. Install scipion-pkpd in its development branch
 ```
 git clone --branch python3_migration https://github.com/cossorzano/scipion-pkpd.git
 ~/scipion3/scipion3 installp -p /home/user/scipion-pkpd --devel
